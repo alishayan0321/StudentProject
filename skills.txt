@@ -1,0 +1,11 @@
+﻿STUDENT PROJECT - SKILLS
+
+Current skills (first-year BSc Computer Science):
+- C programming: variables, conditions, loops, arrays and strings, functions, structures and unions, file handling
+- HTML and CSS: page structure, forms, galleries, responsive layout
+- JavaScript: basics, DOM updates and simple event handling
+- Spreadsheets: formulas, charts and pivot tables in Excel
+- Version control: Git basics and GitHub (this lab)
+
+Next goals: stronger problem solving, data structures, and building small web applications.
+

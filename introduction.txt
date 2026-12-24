@@ -1,0 +1,8 @@
+﻿STUDENT PROJECT - INTRODUCTION
+
+Name: Muhammad Ali Shayan
+Student ID: 20261-42936
+Programme: BSc Computer Science, Institute of Business Management (IoBM), Karachi
+
+This project folder was created for ICT Lab 08 Activity 03. It is used to practise the full Git and GitHub workflow: initialise a repository, track and commit changes, connect to a public GitHub remote, push, and synchronise edits made locally and on GitHub.
+

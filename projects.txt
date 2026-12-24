@@ -1,0 +1,9 @@
+﻿STUDENT PROJECT - PROJECTS
+
+1. VaultGuard - password strength checker and cipher vault (PF project, C)
+2. Library Book Issue and Fine Tracker (PF project, C)
+3. ICT Lab 08 mini website (HTML, CSS) - Activity 01
+4. StudentProject repository - this Git and GitHub practice project (Activity 03)
+
+Each project here is listed with a short description so that changes to this file can be tracked in the repository history.
+
