@@ -7,3 +7,4 @@
 
 Each project here is listed with a short description so that changes to this file can be tracked in the repository history.
 
+GitHub-side update (Part D): This line was added by editing projects.txt directly in the GitHub repository and committing through GitHub. It is then pulled back to the local project to verify synchronization.
