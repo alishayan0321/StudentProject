@@ -9,3 +9,6 @@ Current skills (first-year BSc Computer Science):
 
 Next goals: stronger problem solving, data structures, and building small web applications.
 
+
+Update from Part B step 5: I have also practised staging a file, writing meaningful commit messages, and reading commit history with git log.
+
