@@ -12,3 +12,6 @@ Next goals: stronger problem solving, data structures, and building small web ap
 
 Update from Part B step 5: I have also practised staging a file, writing meaningful commit messages, and reading commit history with git log.
 
+
+Part D sync note (local edit): I edited skills.txt locally, committed it, and pushed it to GitHub. Next I will edit projects.txt on GitHub and pull that change back.
+
